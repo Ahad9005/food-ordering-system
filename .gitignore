@@ -6,9 +6,7 @@ dist/
 # Java
 *.class
 *.jar
-*.war
-*.ear
 
 # OS
 .DS_Store
-Thumbs.db
+Thumbs.db 
